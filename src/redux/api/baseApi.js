@@ -3,9 +3,13 @@ import { tagTypeList } from '../tag-types'
 import { axiosBaseQuery } from '../../helpers/axios/axiosBaseQuery'
 import { getBaseUrl } from '../../helpers/config/envConfig'
 
+
 export const baseApi = createApi({
     reducerPath: 'api',
     baseQuery: axiosBaseQuery({ baseUrl: getBaseUrl() }),
     endpoints: () => ({}),
     tagTypes: tagTypeList
 })
+
+
+console.log("API URL:", process.env.REACT_APP_API_BASE_URL);

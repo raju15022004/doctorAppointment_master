@@ -1,9 +1,6 @@
-# Setup Documentation
+ data base quick link
 
-## Clone The Project
-git clone https://github.com/Ujjalzaman/Doctor-Appointment.git
 
-### Install Frontend
 cd Doctor-Appointment
 - npm install
 - npm start
